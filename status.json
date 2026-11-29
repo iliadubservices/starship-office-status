@@ -1,25 +1,25 @@
 {
-  "updated": "2026-11-28T18:47:51+01:00",
+  "updated": "2026-11-29T08:14:43+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Completed security check, 28 Nov ~06:54",
+      "latest": "Completed security check, 29 Nov ~07:03",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
       "id": "backup",
       "name": "Backup Collector",
       "short": "BC",
-      "latest": "Sent backup resend without scripts, 28 Nov ~11:42",
+      "latest": "Nightly backup done in 6 parts, 28 Nov ~23:47",
       "desc": "Collects daily backup exports of all Grok Bots into one ZIP around 21:00 Moscow time. Read-only."
     },
     {
       "id": "content",
       "name": "Content Drafts",
       "short": "CD",
-      "latest": "Published today's LinkedIn and X posts, 28 Nov ~11:45",
+      "latest": "Published LinkedIn and X posts, 28 Nov ~11:45",
       "desc": "Creates daily LinkedIn/X drafts and weekly privacy digests. Research and draft only."
     },
     {
