@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-29T11:06:01+01:00",
+  "updated": "2026-11-29T18:44:09+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Set 25–30 daily lead cap trial, 29 Nov ~11:04",
+      "latest": "Prepared clean copies of 8 legal documents, 29 Nov ~14:25",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
@@ -19,7 +19,7 @@
       "id": "content",
       "name": "Content Drafts",
       "short": "CD",
-      "latest": "Published LinkedIn and X posts, 29 Nov ~11:05",
+      "latest": "Posted LinkedIn week-in-review and X question, 29 Nov ~11:05",
       "desc": "Creates daily LinkedIn/X drafts and weekly privacy digests. Research and draft only."
     },
     {
@@ -47,7 +47,7 @@
       "id": "claude",
       "name": "Claude Access",
       "short": "CA",
-      "latest": "Opus review blocked by missing review key, 28 Nov ~11:32",
+      "latest": "Reviewed week-in-review drafts, 29 Nov ~10:06",
       "desc": "Helps with personal Claude account access and history review. Never changes without approval."
     }
   ]
