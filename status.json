@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:14:39+01:00",
+  "updated": "2026-11-30T08:42:19+01:00",
   "bots": [
     {
       "id": "ops",
@@ -19,7 +19,7 @@
       "id": "content",
       "name": "Content Drafts",
       "short": "CD",
-      "latest": "Published 2 X posts, 30 Nov ~08:12",
+      "latest": "All of today's posts are now published, 30 Nov ~08:22",
       "desc": "Creates daily LinkedIn/X drafts and weekly privacy digests. Research and draft only."
     },
     {
@@ -40,7 +40,7 @@
       "id": "leads",
       "name": "Lead Generation",
       "short": "LG",
-      "latest": "Started today's lead batch for review, 30 Nov ~08:09",
+      "latest": "Prepared 10-lead outreach batch for review, 30 Nov ~08:25",
       "desc": "Daily lead gen for Esquseo & DUB SERVICES. Privacy/AI compliance leads. Drafts only."
     },
     {
