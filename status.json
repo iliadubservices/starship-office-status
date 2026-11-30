@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-30T11:06:13+01:00",
+  "updated": "2026-11-30T11:37:10+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Sent 2 approved LinkedIn follow-ups, 30 Nov ~08:13",
+      "latest": "Confirmed today's company post is still live, 30 Nov ~11:14",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
