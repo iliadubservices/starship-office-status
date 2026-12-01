@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:42:55+01:00",
+  "updated": "2026-12-01T13:39:01+01:00",
   "bots": [
     {
       "id": "ops",
@@ -40,7 +40,7 @@
       "id": "leads",
       "name": "Lead Generation",
       "short": "LG",
-      "latest": "Sent outreach to 18 leads; 6 more queued for approval, 1 Dec ~12:25",
+      "latest": "Sent outreach to 23 leads (3 email, 20 LinkedIn), 1 Dec ~13:19",
       "desc": "Daily lead gen for Esquseo & DUB SERVICES. Privacy/AI compliance leads. Drafts only."
     },
     {
