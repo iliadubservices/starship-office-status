@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01T08:56:44+01:00",
+  "updated": "2026-12-01T09:18:07+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Reminded about December plugin setup, 1 Dec ~07:10",
+      "latest": "Reviewed meeting outcome; follow-up later if needed, 1 Dec ~09:10",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
@@ -19,7 +19,7 @@
       "id": "content",
       "name": "Content Drafts",
       "short": "CD",
-      "latest": "Drafted two privacy enforcement social posts, 1 Dec ~07:20",
+      "latest": "Published trigger-series post 05 (ISO Sprint), 1 Dec ~08:30",
       "desc": "Creates daily LinkedIn/X drafts and weekly privacy digests. Research and draft only."
     },
     {
