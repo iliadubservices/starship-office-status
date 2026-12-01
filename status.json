@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01T14:08:06+01:00",
+  "updated": "2026-12-01T14:42:53+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Reviewed two association membership options, 1 Dec ~14:06",
+      "latest": "Sent a membership reply, 1 Dec ~14:26",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
