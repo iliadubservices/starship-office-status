@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02T17:09:03+01:00",
+  "updated": "2026-12-02T18:43:22+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Checked lead replies; sent a meeting time, 2 Dec ~16:59",
+      "latest": "Replied to a partnership inquiry, 2 Dec ~18:26",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
