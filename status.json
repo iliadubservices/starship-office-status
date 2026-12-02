@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:38:08+01:00",
+  "updated": "2026-12-02T12:12:19+01:00",
   "bots": [
     {
       "id": "ops",
@@ -19,7 +19,7 @@
       "id": "content",
       "name": "Content Drafts",
       "short": "CD",
-      "latest": "Assembled a 13-slide deck, 2 Dec ~11:33",
+      "latest": "Updated and re-sent a 13-slide deck, 2 Dec ~12:10",
       "desc": "Creates daily LinkedIn/X drafts and weekly privacy digests. Research and draft only."
     },
     {
@@ -40,7 +40,7 @@
       "id": "leads",
       "name": "Lead Generation",
       "short": "LG",
-      "latest": "Sent 3 outreach emails and 17 LinkedIn invites, 2 Dec ~08:23",
+      "latest": "Sent a LinkedIn follow-up message, 2 Dec ~11:54",
       "desc": "Daily lead gen for Esquseo & DUB SERVICES. Privacy/AI compliance leads. Drafts only."
     },
     {
