@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02T14:40:10+01:00",
+  "updated": "2026-12-02T17:09:03+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Prepared a detailed client call prep note, 2 Dec ~14:20",
+      "latest": "Checked lead replies; sent a meeting time, 2 Dec ~16:59",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
