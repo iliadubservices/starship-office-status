@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T12:38:43+01:00",
+  "updated": "2026-12-02T13:36:39+01:00",
   "bots": [
     {
       "id": "ops",
@@ -19,7 +19,7 @@
       "id": "content",
       "name": "Content Drafts",
       "short": "CD",
-      "latest": "Drafted a 30-slide presentation structure, 2 Dec ~12:34",
+      "latest": "Fact-checked slide deck and applying wording edits, 2 Dec ~13:28",
       "desc": "Creates daily LinkedIn/X drafts and weekly privacy digests. Research and draft only."
     },
     {
