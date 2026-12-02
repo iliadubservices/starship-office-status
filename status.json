@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01T18:43:10+01:00",
+  "updated": "2026-12-02T06:57:52+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Sent 12 approved follow-up emails, 1 Dec ~18:20",
+      "latest": "Added a product-sales track to the February plan, 1 Dec ~19:28",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
@@ -26,7 +26,7 @@
       "id": "dev",
       "name": "Esquseo Dev",
       "short": "ED",
-      "latest": "Started a read-only product migration plan, 1 Dec ~18:11",
+      "latest": "Posted a product migration plan for review, 1 Dec ~18:21",
       "desc": "Engineering for Esquseo. Code review, patches, deploy prep. Never pushes to main without approval."
     },
     {
