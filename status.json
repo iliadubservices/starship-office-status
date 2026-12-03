@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03T09:15:25+01:00",
+  "updated": "2026-12-03T10:40:54+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Sent a call reschedule reply, 3 Dec ~09:07",
+      "latest": "Sent a follow-up about a mixed-up reply, 3 Dec ~10:20",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
@@ -33,7 +33,7 @@
       "id": "scout",
       "name": "Job Scout",
       "short": "JS",
-      "latest": "Submitted 2 job applications, 2 Dec ~14:31",
+      "latest": "Reviewed 6 new roles and drafted a cover letter, 3 Dec ~10:35",
       "desc": "Daily scout for jobs and freelance matching your profile. Drafts only."
     },
     {
