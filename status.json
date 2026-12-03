@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T08:07:02+01:00",
+  "updated": "2026-12-03T08:38:17+01:00",
   "bots": [
     {
       "id": "ops",
@@ -12,14 +12,14 @@
       "id": "backup",
       "name": "Backup Collector",
       "short": "BC",
-      "latest": "Tried to finish remote backup setup, 3 Dec ~08:05",
+      "latest": "Switched nightly backups to cloud upload only, 3 Dec ~08:20",
       "desc": "Collects daily backup exports of all Grok Bots into one ZIP around 21:00 Moscow time. Read-only."
     },
     {
       "id": "content",
       "name": "Content Drafts",
       "short": "CD",
-      "latest": "Reviewed and fact-checked article drafts, 3 Dec ~07:35",
+      "latest": "Published 3 X posts and 2 LinkedIn posts, 3 Dec ~08:30",
       "desc": "Creates daily LinkedIn/X drafts and weekly privacy digests. Research and draft only."
     },
     {
@@ -40,7 +40,7 @@
       "id": "leads",
       "name": "Lead Generation",
       "short": "LG",
-      "latest": "Prepared briefing for a partnership call, 3 Dec ~06:50",
+      "latest": "Started research on a 30-lead batch, 3 Dec ~08:25",
       "desc": "Daily lead gen for Esquseo & DUB SERVICES. Privacy/AI compliance leads. Drafts only."
     },
     {
