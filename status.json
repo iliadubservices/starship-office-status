@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03T08:38:17+01:00",
+  "updated": "2026-12-03T09:15:25+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Sent a partnership call reminder, 3 Dec ~07:26",
+      "latest": "Sent a call reschedule reply, 3 Dec ~09:07",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
@@ -40,7 +40,7 @@
       "id": "leads",
       "name": "Lead Generation",
       "short": "LG",
-      "latest": "Started research on a 30-lead batch, 3 Dec ~08:25",
+      "latest": "Sent 29 LinkedIn outreach invites, 3 Dec ~09:05",
       "desc": "Daily lead gen for Esquseo & DUB SERVICES. Privacy/AI compliance leads. Drafts only."
     },
     {
