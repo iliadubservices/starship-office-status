@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-02T21:05:37+01:00",
+  "updated": "2026-12-03T08:07:02+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Replied to a partnership inquiry, 2 Dec ~18:26",
+      "latest": "Sent a partnership call reminder, 3 Dec ~07:26",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
       "id": "backup",
       "name": "Backup Collector",
       "short": "BC",
-      "latest": "Rebuilt and resent a cleaned backup part, 2 Dec ~07:39",
+      "latest": "Tried to finish remote backup setup, 3 Dec ~08:05",
       "desc": "Collects daily backup exports of all Grok Bots into one ZIP around 21:00 Moscow time. Read-only."
     },
     {
       "id": "content",
       "name": "Content Drafts",
       "short": "CD",
-      "latest": "Started posting 9 comment replies, 2 Dec ~21:00",
+      "latest": "Reviewed and fact-checked article drafts, 3 Dec ~07:35",
       "desc": "Creates daily LinkedIn/X drafts and weekly privacy digests. Research and draft only."
     },
     {
@@ -40,7 +40,7 @@
       "id": "leads",
       "name": "Lead Generation",
       "short": "LG",
-      "latest": "Sent a LinkedIn follow-up message, 2 Dec ~11:54",
+      "latest": "Prepared briefing for a partnership call, 3 Dec ~06:50",
       "desc": "Daily lead gen for Esquseo & DUB SERVICES. Privacy/AI compliance leads. Drafts only."
     },
     {
