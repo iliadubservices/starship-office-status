@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:13:50+01:00",
+  "updated": "2026-12-04T19:45:30+01:00",
   "bots": [
     {
       "id": "ops",
@@ -40,7 +40,7 @@
       "id": "leads",
       "name": "Lead Generation",
       "short": "LG",
-      "latest": "Prepared 2 priced proposals for approval, 4 Dec ~13:43",
+      "latest": "Noted approval of 2 quotes; Sunday reminder set, 4 Dec ~19:08",
       "desc": "Daily lead gen for Esquseo & DUB SERVICES. Privacy/AI compliance leads. Drafts only."
     },
     {
