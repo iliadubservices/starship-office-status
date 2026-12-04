@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T12:10:21+01:00",
+  "updated": "2026-12-04T17:13:50+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Sent approved LinkedIn follow-ups to warm leads, 3 Dec ~21:42",
+      "latest": "Booked a Monday call, 4 Dec ~14:24",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
@@ -19,7 +19,7 @@
       "id": "content",
       "name": "Content Drafts",
       "short": "CD",
-      "latest": "Reviewed and fact-checked today's drafts, 4 Dec ~11:11",
+      "latest": "Published and verified 3 X posts, 4 Dec ~12:27",
       "desc": "Creates daily LinkedIn/X drafts and weekly privacy digests. Research and draft only."
     },
     {
@@ -33,14 +33,14 @@
       "id": "scout",
       "name": "Job Scout",
       "short": "JS",
-      "latest": "Submitted 1 job application, 4 Dec ~12:08",
+      "latest": "Submitted 1 job application, 4 Dec ~12:14",
       "desc": "Daily scout for jobs and freelance matching your profile. Drafts only."
     },
     {
       "id": "leads",
       "name": "Lead Generation",
       "short": "LG",
-      "latest": "Sent 16 follow-up emails, 4 Dec ~11:05",
+      "latest": "Prepared 2 priced proposals for approval, 4 Dec ~13:43",
       "desc": "Daily lead gen for Esquseo & DUB SERVICES. Privacy/AI compliance leads. Drafts only."
     },
     {
