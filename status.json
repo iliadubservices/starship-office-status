@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:43:10+01:00",
+  "updated": "2026-12-04T12:10:21+01:00",
   "bots": [
     {
       "id": "ops",
@@ -33,7 +33,7 @@
       "id": "scout",
       "name": "Job Scout",
       "short": "JS",
-      "latest": "Submitted 1 job application, 3 Dec ~11:05",
+      "latest": "Submitted 1 job application, 4 Dec ~12:08",
       "desc": "Daily scout for jobs and freelance matching your profile. Drafts only."
     },
     {
