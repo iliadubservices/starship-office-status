@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-05T11:18:24+01:00",
+  "updated": "2026-12-05T13:06:42+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Built a call presentation and client questionnaire, 5 Dec ~11:10",
+      "latest": "Planned Monday letter and call follow-up, 5 Dec ~11:50",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
       "id": "backup",
       "name": "Backup Collector",
       "short": "BC",
-      "latest": "Daily backup done (60 MB), 3 Dec ~23:48",
+      "latest": "Daily backup done (66 MB), 4 Dec ~23:40",
       "desc": "Collects daily backup exports of all Grok Bots into one ZIP around 21:00 Moscow time. Read-only."
     },
     {
