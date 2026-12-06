@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-06T13:13:00+01:00",
+  "updated": "2026-12-06T13:41:00+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Planned Monday letter and call follow-up, 5 Dec ~11:50",
+      "latest": "Delivered a written assessment, 6 Dec ~13:37",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
@@ -26,7 +26,7 @@
       "id": "dev",
       "name": "Esquseo Dev",
       "short": "ED",
-      "latest": "Opened redesign pull request; local checks passed, 6 Dec ~12:44",
+      "latest": "Opened redesign PR; full test pass underway, 6 Dec ~13:40",
       "desc": "Engineering for Esquseo. Code review, patches, deploy prep. Never pushes to main without approval."
     },
     {
