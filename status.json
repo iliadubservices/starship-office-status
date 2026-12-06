@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:10:47+01:00",
+  "updated": "2026-12-06T12:41:00+01:00",
   "bots": [
     {
       "id": "ops",
@@ -19,14 +19,14 @@
       "id": "content",
       "name": "Content Drafts",
       "short": "CD",
-      "latest": "Prepared a draft and Sunday X options, 6 Dec ~06:49",
+      "latest": "Published today's LinkedIn and X posts, 6 Dec ~11:55",
       "desc": "Creates daily LinkedIn/X drafts and weekly privacy digests. Research and draft only."
     },
     {
       "id": "dev",
       "name": "Esquseo Dev",
       "short": "ED",
-      "latest": "Posted a product migration plan for review, 1 Dec ~18:21",
+      "latest": "Started redesign phase 1 pull request, 6 Dec ~12:38",
       "desc": "Engineering for Esquseo. Code review, patches, deploy prep. Never pushes to main without approval."
     },
     {
@@ -40,7 +40,7 @@
       "id": "leads",
       "name": "Lead Generation",
       "short": "LG",
-      "latest": "Reminded about pending quotes; nothing sent yet, 6 Dec ~08:05",
+      "latest": "Prepared two tender drafts; nothing sent yet, 6 Dec ~08:05",
       "desc": "Daily lead gen for Esquseo & DUB SERVICES. Privacy/AI compliance leads. Drafts only."
     },
     {
