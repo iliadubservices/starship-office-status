@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:06:42+01:00",
+  "updated": "2026-12-06T08:13:35+01:00",
   "bots": [
     {
       "id": "ops",
@@ -12,7 +12,7 @@
       "id": "backup",
       "name": "Backup Collector",
       "short": "BC",
-      "latest": "Daily backup done (66 MB), 4 Dec ~23:40",
+      "latest": "Daily backup done (61.4 MB), 5 Dec ~23:45",
       "desc": "Collects daily backup exports of all Grok Bots into one ZIP around 21:00 Moscow time. Read-only."
     },
     {
