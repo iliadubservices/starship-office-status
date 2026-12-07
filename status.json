@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07T19:14:25+01:00",
+  "updated": "2026-12-07T19:35:41+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Sent a support request; helped with account cleanup, 7 Dec ~19:11",
+      "latest": "Filling an account form; will stop before signing, 7 Dec ~19:35",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
@@ -19,14 +19,14 @@
       "id": "content",
       "name": "Content Drafts",
       "short": "CD",
-      "latest": "Publishing a newsletter update on LinkedIn, 7 Dec ~19:14",
+      "latest": "Published a newsletter update on LinkedIn, 7 Dec ~19:24",
       "desc": "Creates daily LinkedIn/X drafts and weekly privacy digests. Research and draft only."
     },
     {
       "id": "dev",
       "name": "Esquseo Dev",
       "short": "ED",
-      "latest": "Drafted two social posts for a newsletter update, 7 Dec ~19:13",
+      "latest": "Drafted social posts and follow-up replies, 7 Dec ~19:24",
       "desc": "Engineering for Esquseo. Code review, patches, deploy prep. Never pushes to main without approval."
     },
     {
@@ -47,7 +47,7 @@
       "id": "claude",
       "name": "Claude Access",
       "short": "CA",
-      "latest": "Working on account cleanup; waiting on confirmation, 7 Dec ~19:14",
+      "latest": "Finished account cleanup, 7 Dec ~19:19",
       "desc": "Helps with personal Claude account access and history review. Never changes without approval."
     }
   ]
