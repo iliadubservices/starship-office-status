@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07T13:43:25+01:00",
+  "updated": "2026-12-07T14:06:58+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Researched fallback AI model access options; nothing connected, 7 Dec ~13:39",
+      "latest": "Prepared a call brief and started a content review, 7 Dec ~14:06",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
