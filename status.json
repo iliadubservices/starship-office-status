@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07T08:09:44+01:00",
+  "updated": "2026-12-07T08:41:03+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Delivered a written assessment, 6 Dec ~13:37",
+      "latest": "Sent an approved meeting questionnaire by email, 7 Dec ~08:07",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
@@ -40,14 +40,14 @@
       "id": "leads",
       "name": "Lead Generation",
       "short": "LG",
-      "latest": "Updated two tender drafts with company details; nothing sent, 6 Dec ~15:23",
+      "latest": "Prepared 17 LinkedIn outreach drafts, none sent, 7 Dec ~08:36",
       "desc": "Daily lead gen for Esquseo & DUB SERVICES. Privacy/AI compliance leads. Drafts only."
     },
     {
       "id": "claude",
       "name": "Claude Access",
       "short": "CA",
-      "latest": "Reviewed week-in-review drafts, 29 Nov ~10:06",
+      "latest": "Review run blocked by an access issue, 7 Dec ~08:34",
       "desc": "Helps with personal Claude account access and history review. Never changes without approval."
     }
   ]
