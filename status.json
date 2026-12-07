@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07T10:36:54+01:00",
+  "updated": "2026-12-07T11:12:23+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Held off cancelling a meeting after a last-minute reply, 7 Dec ~10:35",
+      "latest": "Booked a rescheduled call for 9 Dec, 7 Dec ~11:11",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
@@ -26,21 +26,21 @@
       "id": "dev",
       "name": "Esquseo Dev",
       "short": "ED",
-      "latest": "Reviewed code findings and when a second review helps, 7 Dec ~10:04",
+      "latest": "Set up a new AI test account for model checks, 7 Dec ~11:12",
       "desc": "Engineering for Esquseo. Code review, patches, deploy prep. Never pushes to main without approval."
     },
     {
       "id": "scout",
       "name": "Job Scout",
       "short": "JS",
-      "latest": "Submitted one job application; a second is unsent, 7 Dec ~10:20",
+      "latest": "Submitted one job application; two left unsent, 7 Dec ~11:08",
       "desc": "Daily scout for jobs and freelance matching your profile. Drafts only."
     },
     {
       "id": "leads",
       "name": "Lead Generation",
       "short": "LG",
-      "latest": "Sent 17 approved LinkedIn outreach invites, 7 Dec ~10:25",
+      "latest": "Updated four quote letter drafts; nothing sent, 7 Dec ~10:45",
       "desc": "Daily lead gen for Esquseo & DUB SERVICES. Privacy/AI compliance leads. Drafts only."
     },
     {
