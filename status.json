@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:42:00+01:00",
+  "updated": "2026-12-07T08:09:44+01:00",
   "bots": [
     {
       "id": "ops",
@@ -12,7 +12,7 @@
       "id": "backup",
       "name": "Backup Collector",
       "short": "BC",
-      "latest": "Daily backup done (61.4 MB), 5 Dec ~23:45",
+      "latest": "Daily backup done (61.4 MB), 6 Dec ~23:43",
       "desc": "Collects daily backup exports of all Grok Bots into one ZIP around 21:00 Moscow time. Read-only."
     },
     {
@@ -26,7 +26,7 @@
       "id": "dev",
       "name": "Esquseo Dev",
       "short": "ED",
-      "latest": "Verified live sign-in, checkout and export, 6 Dec ~16:01",
+      "latest": "Scheduled site wording and landing updates for 14 Dec, 6 Dec ~16:02",
       "desc": "Engineering for Esquseo. Code review, patches, deploy prep. Never pushes to main without approval."
     },
     {
