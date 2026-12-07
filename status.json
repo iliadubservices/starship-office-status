@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07T12:37:48+01:00",
+  "updated": "2026-12-07T13:43:25+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Sent one approved LinkedIn reply, 7 Dec ~11:51",
+      "latest": "Researched fallback AI model access options; nothing connected, 7 Dec ~13:39",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
