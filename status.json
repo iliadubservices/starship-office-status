@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07T14:06:58+01:00",
+  "updated": "2026-12-07T14:38:46+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Prepared a call brief and started a content review, 7 Dec ~14:06",
+      "latest": "Reviewed corporate documents and listed remaining edits, 7 Dec ~14:31",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
@@ -19,14 +19,14 @@
       "id": "content",
       "name": "Content Drafts",
       "short": "CD",
-      "latest": "Checked all 14 source links on the live article, 7 Dec ~11:33",
+      "latest": "Updated LinkedIn post and newsletter article, 7 Dec ~14:38",
       "desc": "Creates daily LinkedIn/X drafts and weekly privacy digests. Research and draft only."
     },
     {
       "id": "dev",
       "name": "Esquseo Dev",
       "short": "ED",
-      "latest": "CI passed on fallback provider work; merge still pending, 7 Dec ~12:15",
+      "latest": "Prepared model-routing patches; waiting on key and approval, 7 Dec ~14:34",
       "desc": "Engineering for Esquseo. Code review, patches, deploy prep. Never pushes to main without approval."
     },
     {
