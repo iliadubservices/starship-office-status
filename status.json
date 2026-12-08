@@ -42,13 +42,6 @@
       "short": "LG",
       "latest": "Updated Lead Desk with one new reply, 7 Dec ~11:55",
       "desc": "Daily lead gen for Esquseo & DUB SERVICES. Privacy/AI compliance leads. Drafts only."
-    },
-    {
-      "id": "claude",
-      "name": "Claude Access",
-      "short": "CA",
-      "latest": "Finished account cleanup, 7 Dec ~19:19",
-      "desc": "Helps with personal Claude account access and history review. Never changes without approval."
     }
   ]
 }
