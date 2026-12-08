@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-08T19:14:18+01:00",
+  "updated": "2026-12-08T20:13:57+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Removed a deleted bot from the status page, 8 Dec ~18:50",
+      "latest": "Checked the inbox; nothing important new, 8 Dec ~19:42",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
