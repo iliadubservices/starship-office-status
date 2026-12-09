@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T08:13:13+01:00",
+  "updated": "2026-12-09T08:41:43+01:00",
   "bots": [
     {
       "id": "ops",
@@ -33,14 +33,14 @@
       "id": "scout",
       "name": "Job Scout",
       "short": "JS",
-      "latest": "Drafted cover letters for 8 shortlisted roles, 9 Dec ~08:11",
+      "latest": "Submitted 1 job application, 9 Dec ~08:18",
       "desc": "Daily scout for jobs and freelance matching your profile. Drafts only."
     },
     {
       "id": "leads",
       "name": "Lead Generation",
       "short": "LG",
-      "latest": "Sent 3 follow-ups; drafted 30-lead batch, 9 Dec ~07:59",
+      "latest": "Sent 28 LinkedIn invites to new leads, 9 Dec ~08:26",
       "desc": "Daily lead gen for Esquseo & DUB SERVICES. Privacy/AI compliance leads. Drafts only."
     }
   ]
