@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09T12:36:21+01:00",
+  "updated": "2026-12-09T13:10:32+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Sent partnership agreement; checked lead replies, 9 Dec ~12:34",
+      "latest": "Filled payment-account onboarding form, 9 Dec ~13:03",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
