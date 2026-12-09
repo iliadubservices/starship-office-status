@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09T10:37:17+01:00",
+  "updated": "2026-12-09T11:37:29+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Sent a note to a late meeting contact, 9 Dec ~10:36",
+      "latest": "Drafted support follow-up; reviewed partnership agreement, 9 Dec ~11:36",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
@@ -19,7 +19,7 @@
       "id": "content",
       "name": "Content Drafts",
       "short": "CD",
-      "latest": "Published LinkedIn and X posts on age checks, 9 Dec ~07:47",
+      "latest": "Posted a reply to a LinkedIn comment, 9 Dec ~11:29",
       "desc": "Creates daily LinkedIn/X drafts and weekly privacy digests. Research and draft only."
     },
     {
