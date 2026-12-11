@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-11T09:12:00+01:00",
+  "updated": "2026-12-11T09:13:47+01:00",
   "bots": [
     {
       "id": "ops",
       "name": "Ops Tracker",
       "short": "OT",
-      "latest": "Reviewed a legal document package, 10 Dec ~15:06",
+      "latest": "Sent a follow-up email to a lead, 11 Dec ~09:11",
       "desc": "Tracks lead replies, manages reminders, backups, and operational checks. Drafts follow-ups only. Never sends without approval."
     },
     {
       "id": "backup",
       "name": "Backup Collector",
       "short": "BC",
-      "latest": "Daily backup done (74.7 MB), 9 Dec ~23:46",
+      "latest": "Daily backup done (71.7 MB), 10 Dec ~23:40",
       "desc": "Collects daily backup exports of all Grok Bots into one ZIP around 21:00 Moscow time. Read-only."
     },
     {
       "id": "content",
       "name": "Content Drafts",
       "short": "CD",
-      "latest": "Posted replies to LinkedIn comments, 10 Dec ~12:22",
+      "latest": "Drafted a weekly newsletter issue, 11 Dec ~09:11",
       "desc": "Creates daily LinkedIn/X drafts and weekly privacy digests. Research and draft only."
     },
     {
@@ -33,14 +33,14 @@
       "id": "scout",
       "name": "Job Scout",
       "short": "JS",
-      "latest": "Prepared a daily job batch, 2 medium matches, 10 Dec ~10:29",
+      "latest": "Prepared a daily job batch, 3 medium matches, 11 Dec ~07:30",
       "desc": "Daily scout for jobs and freelance matching your profile. Drafts only."
     },
     {
       "id": "leads",
       "name": "Lead Generation",
       "short": "LG",
-      "latest": "Sent 25 LinkedIn invites to new leads, 10 Dec ~15:19",
+      "latest": "Drafted 23 new lead invitations, 11 Dec ~07:33",
       "desc": "Daily lead gen for Esquseo & DUB SERVICES. Privacy/AI compliance leads. Drafts only."
     }
   ]
